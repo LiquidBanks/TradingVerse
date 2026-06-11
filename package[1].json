@@ -1,0 +1,3 @@
+{ "name":"tradingverse-server", "version":"1.0.0", "main":"server-node.js",
+  "scripts":{"start":"node server-node.js","test":"node test-server.js"},
+  "dependencies":{"ws":"^8.17.0"} }
